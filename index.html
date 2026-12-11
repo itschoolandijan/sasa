@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050617">
+  <title>SPACE WORLD | Explore the Universe</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="stars"></div>
+  <div class="stars stars-two"></div>
+
+  <header class="header">
+    <a href="#" class="logo">🚀 SPACE<span>WORLD</span></a>
+
+    <nav>
+      <a href="#home" data-i18n="home">Bosh sahifa</a>
+      <a href="#explore" data-i18n="explore">Koinot</a>
+      <a href="#planets" data-i18n="planets">Sayyoralar</a>
+      <a href="#missions" data-i18n="missions">Missiyalar</a>
+    </nav>
+
+    <div class="header-actions">
+      <select id="language" aria-label="Language">
+        <option value="uz">UZ</option>
+        <option value="ru">RU</option>
+        <option value="en">EN</option>
+      </select>
+      <button id="themeBtn" aria-label="Change theme">☀️</button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow" data-i18n="eyebrow">CHEKSIZLIK SARI SAYOHAT</span>
+
+        <h1 data-i18n="heroTitle">
+          KOINOTNING<br>
+          <span>CHEKSIZ OLAMI</span>
+        </h1>
+
+        <p data-i18n="heroText">
+          Sayyoralar, yulduzlar, galaktikalar va insoniyat hali
+          to‘liq kashf etmagan sirli olam bilan tanishing.
+        </p>
+
+        <a href="#explore" class="primary-btn" data-i18n="discover">
+          Sayohatni boshlash →
+        </a>
+      </div>
+
+      <div class="solar-system">
+        <div class="sun"></div>
+        <div class="orbit orbit-one"><div class="planet mercury"></div></div>
+        <div class="orbit orbit-two"><div class="planet venus"></div></div>
+        <div class="orbit orbit-three"><div class="planet earth"></div></div>
+        <div class="orbit orbit-four"><div class="planet mars"></div></div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>01 / 08</span>
+        <span data-i18n="heroBottom">KOINOTNI KASHF ETING</span>
+        <span>SCROLL ↓</span>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div>
+        <strong>8</strong>
+        <span data-i18n="stat1">Quyosh tizimidagi sayyoralar</span>
+      </div>
+      <div>
+        <strong>100B+</strong>
+        <span data-i18n="stat2">Somon Yo‘lidagi yulduzlar (taxminan)</span>
+      </div>
+      <div>
+        <strong>13.8B</strong>
+        <span data-i18n="stat3">Koinot yoshi (yil)</span>
+      </div>
+      <div>
+        <strong>∞</strong>
+        <span data-i18n="stat4">Kashf etilmagan sirlar</span>
+      </div>
+    </section>
+
+    <section class="section" id="explore">
+      <div class="section-heading">
+        <span class="eyebrow">SPACE ENCYCLOPEDIA</span>
+        <h2 data-i18n="exploreTitle">Koinot olamini o‘rganing</h2>
+        <p data-i18n="exploreText">O‘zingiz qiziqqan kosmik obyektni tanlang.</p>
+      </div>
+
+      <div class="search-box">
+        <span>⌕</span>
+        <input id="search" type="search" placeholder="Koinotdan qidirish..." data-i18n-placeholder="search">
+      </div>
+
+      <div class="filters">
+        <button class="filter active" data-category="all" data-i18n="all">Barchasi</button>
+        <button class="filter" data-category="planets" data-i18n="planets">Sayyoralar</button>
+        <button class="filter" data-category="stars" data-i18n="stars">Yulduzlar</button>
+        <button class="filter" data-category="galaxies" data-i18n="galaxies">Galaktikalar</button>
+        <button class="filter" data-category="objects" data-i18n="objects">Kosmik obyektlar</button>
+        <button class="filter" data-category="missions" data-i18n="missions">Missiyalar</button>
+      </div>
+
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <section class="planet-section" id="planets">
+      <div class="section-heading">
+        <span class="eyebrow">SOLAR SYSTEM</span>
+        <h2 data-i18n="planetTitle">Quyosh tizimi</h2>
+        <p data-i18n="planetText">Quyosh atrofida aylanadigan sakkizta sayyora.</p>
+      </div>
+
+      <div class="planet-display">
+        <div class="planet-show mercury-show"><span>☿</span></div>
+        <div class="planet-show venus-show"><span>♀</span></div>
+        <div class="planet-show earth-show"><span>🌍</span></div>
+        <div class="planet-show mars-show"><span>♂</span></div>
+        <div class="planet-show jupiter-show"><span>♃</span></div>
+        <div class="planet-show saturn-show"><span>🪐</span></div>
+        <div class="planet-show uranus-show"><span>♅</span></div>
+        <div class="planet-show neptune-show"><span>♆</span></div>
+      </div>
+
+      <p class="planet-note" data-i18n="planetNote">
+        Sayyoralar haqida batafsil ma’lumot olish uchun yuqoridagi kartalarni bosing.
+      </p>
+    </section>
+
+    <section class="missions-section" id="missions">
+      <div class="mission-content">
+        <span class="eyebrow">HUMANITY BEYOND EARTH</span>
+        <h2 data-i18n="missionTitle">Insoniyatning koinot sari qadamlari</h2>
+        <p data-i18n="missionText">
+          Kosmik tadqiqotlar insoniyatga Oy, Mars va uzoq olamlarni
+          o‘rganish imkonini bermoqda.
+        </p>
+        <a href="#explore" class="primary-btn" data-i18n="missionButton">Missiyalarni o‘rganish →</a>
+      </div>
+    </section>
+
+    <section class="about section">
+      <div class="about-image"></div>
+
+      <div class="about-content">
+        <span class="eyebrow">ABOUT SPACE WORLD</span>
+        <h2 data-i18n="aboutTitle">Koinot — cheksiz bilimlar olami</h2>
+        <p data-i18n="aboutText">
+          SPACE WORLD — sayyoralar, yulduzlar, galaktikalar va
+          kosmik tadqiqotlar haqida ma’lumot beruvchi interaktiv
+          bilim platformasi.
+        </p>
+        <a href="#explore" class="primary-btn" data-i18n="aboutButton">Kashf etishda davom etish →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <a href="#" class="logo">🚀 SPACE<span>WORLD</span></a>
+    <p data-i18n="footer">Koinotni kashf eting. Orzularingiz chegarasiz bo‘lsin.</p>
+    <small>© 2026 SPACE WORLD</small>
+  </footer>
+
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <button class="close-modal" id="closeModal">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
